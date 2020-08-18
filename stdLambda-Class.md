@@ -180,7 +180,7 @@ Sub Main()
     set stdLambda.oFunctExt("MyLookups") = Lookups
     
     'Create and evaluate:
-    Debug.Print stdArray.Create("MBG","TBD", "CLR").map(stdLambda.Create("MyLookups($1)("FullName")")).join() '...
+    Debug.Print stdArray.Create("MBG","TBD", "CLR").map(stdLambda.Create("MyLookups($1)(""FullName"")")).join() '...
 End Sub
 ```
 
