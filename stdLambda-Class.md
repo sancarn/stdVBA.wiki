@@ -1,9 +1,5 @@
 # Lambda Expressions for VBA
 
-Over the past year I and some others have been building up our knowledge of how programming languages work, how compilers work and how interpreters work. The long term goal of which was to produce a high performance, extendable interpreter in VBA.
-
-Now, 1 year on from when I started this project I bring you `stdLambda` library.
-
 ## What is a Lambda Expressions?
 
 A lambda expression/anonymous function is a function definition that is not bound to a name. Lambda expressions are usually "1st class citezens" which means they can be passed to other functions for evaluation.
